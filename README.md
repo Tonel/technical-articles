@@ -1189,7 +1189,8 @@
 -   [Can invisible_playwright Beat Bot Detection? A Hands-On Test and Review](https://www.scraping.club/p/invisible-playwright-beat-bot-detection-scraping)
 -   [SERP APIs vs. Web Search APIs: Understanding the Real Differences](https://www.scraping.club/p/serp-apis-vs-web-search-apis)
 -   [Playwright MCP vs chrome-devtools-mcp: Clearing Up the Confusion](https://www.scraping.club/p/playwright-mcp-vs-chrome-devtools-mcp)
-
+-   [How Humanization Works in Anti-Detect Browser Automation Tools](https://www.scraping.club/p/how-humanization-works-web-scraping)
+-   
 ## Tina
 -   [How To Create a Markdown Blog With Next.js](https://tina.io/blog/simple-markdown-blog-nextjs/)
 
@@ -1210,5 +1211,4 @@
 -   [Exposure Management Best Practices Cheat Sheet](https://www.wiz.io/lp/exposure-management-best-practices-cheat-sheet) (Ghostwriting)
 -   [AI Supply Chain Security Best Practices Cheat Sheet](https://www.wiz.io/lp/ai-supply-chain-security-best-practices-cheat-sheet) (Ghostwriting)
 -   [Prompt Injection Attacks on Cloud AI Agents in Six Steps](https://www.wiz.io/lp/prompt-injection-incident-response-playbook) (Ghostwriting)
--   [How Humanization Works in Anti-Detect Browser Automation Tools](https://www.scraping.club/p/how-humanization-works-web-scraping) (Ghostwriting)
 
