@@ -459,6 +459,11 @@
 -   [How Beauty Brands Use Data to Understand Consumers and Stay Ahead of Trends](https://brightdata.com/blog/brightdata-in-practice/cosmetic-brands-using-data-sets)
 -   [How to Set Up a Proxy in Windows 10 (Version 22H2): HTTP, HTTPS, and SOCKS Proxy Setup](https://brightdata.com/blog/how-tos/set-up-a-proxy-in-windows-10)
 -   [What Is Data Extraction? Tools, Techniques, Examples, and Services](https://brightdata.com/blog/brightdata-in-practice/what-is-data-extraction)
+-   [Monitor and Observe the Bright Data MCP with Kong](https://brightdata.com/blog/ai/kong-with-bright-data)
+-   [MCP vs CLI in AI Agents: Full Comparison With Examples](https://brightdata.com/blog/ai/mcp-vs-cli)
+-   [12 Best Cursor Plugins to Boost Your Coding Workflow in 2026](https://brightdata.com/blog/ai/best-cursor-plugins)
+-   [Best CLI Tools for Developers and AI Agents in 2027: Top 12 Compared](https://brightdata.com/blog/ai/best-cli-tools)
+-   [Build a Multimodal, Multi-Agent AI System for LinkedIn Post Analysis](https://brightdata.com/blog/ai/multimodal-multi-agent-linkedin-post-analysis)
 
 ### Bright Data x Geekflare
 -   [How to Scrape Google Search Results: SERP Scraping in Python](https://geekflare.com/how-to-perform-serp-scraping-in-python/)
