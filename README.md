@@ -1058,6 +1058,7 @@
 -   [Is AI Crawling Really Bad? AI vs. Traditional Web Crawling Explained](https://pub.towardsai.net/is-ai-crawling-really-bad-ai-vs-traditional-web-crawling-explained-8ce48367405d)
 -   [What Reddit’s Login Shift Means for Discussion Data Collection](https://medium.com/@antozanini/what-reddits-login-shift-means-for-discussion-data-collection-ca653ee06478)
 -   [Self-Healing Web Scrapers: Fix Broken Scrapers with AI](https://medium.com/@antozanini/self-healing-web-scrapers-fix-broken-scrapers-with-ai-088aa2d8af40)
+-   [Build Highly Scalable Web Scrapers with Plain-English Prompts](https://medium.com/@antozanini/build-highly-scalable-web-scrapers-with-plain-english-prompts-2bbb871ed32e)
 
 ## Mito      
 -   [Automatically Generating Data Exploration Code in Python With Mito](https://dev.to/antozanini/automatically-generating-data-exploration-code-in-python-with-mito-3j7l)
