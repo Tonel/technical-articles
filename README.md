@@ -465,6 +465,9 @@
 -   [12 Best Cursor Plugins to Boost Your Coding Workflow in 2026](https://brightdata.com/blog/ai/best-cursor-plugins)
 -   [Best CLI Tools for Developers and AI Agents in 2027: Top 12 Compared](https://brightdata.com/blog/ai/best-cli-tools)
 -   [Build a Multimodal, Multi-Agent AI System for LinkedIn Post Analysis](https://brightdata.com/blog/ai/multimodal-multi-agent-linkedin-post-analysis)
+-   [How to Use Jev with Scraped Data: Scenarios and Examples with Code](https://brightdata.com/blog/ai/jev-with-bright-data)
+-   [How to Prevent Blocks in Sherlock with Bright Data Web Unlocker API](https://brightdata.com/blog/how-tos/sherlock-with-bright-data)
+-   [8 Best Black Friday Deal Monitor Tools, Price Trackers, and APIs Compared](https://brightdata.com/blog/web-data/best-black-friday-deal-monitor-tools)
 
 ### Bright Data x Geekflare
 -   [How to Scrape Google Search Results: SERP Scraping in Python](https://geekflare.com/how-to-perform-serp-scraping-in-python/)
