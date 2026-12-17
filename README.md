@@ -1060,6 +1060,7 @@
 -   [Self-Healing Web Scrapers: Fix Broken Scrapers with AI](https://medium.com/@antozanini/self-healing-web-scrapers-fix-broken-scrapers-with-ai-088aa2d8af40)
 -   [Build Highly Scalable Web Scrapers with Plain-English Prompts](https://medium.com/@antozanini/build-highly-scalable-web-scrapers-with-plain-english-prompts-2bbb871ed32e)
 -   [How to Reduce Residential Proxy Bandwidth Costs](https://medium.com/@antozanini/how-to-reduce-residential-proxy-bandwidth-costs-022807d01db0)
+-   [Why Residential Proxies Fail to Bypass Akamai Bot Manager](https://medium.com/@antozanini/why-residential-proxies-fail-to-bypass-akamai-bot-manager-4da52a0d3b37)
 
 ## Mito      
 -   [Automatically Generating Data Exploration Code in Python With Mito](https://dev.to/antozanini/automatically-generating-data-exploration-code-in-python-with-mito-3j7l)
