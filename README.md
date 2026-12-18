@@ -1066,6 +1066,7 @@
 -   [Build Highly Scalable Web Scrapers with Plain-English Prompts](https://medium.com/@antozanini/build-highly-scalable-web-scrapers-with-plain-english-prompts-2bbb871ed32e)
 -   [How to Reduce Residential Proxy Bandwidth Costs](https://medium.com/@antozanini/how-to-reduce-residential-proxy-bandwidth-costs-022807d01db0)
 -   [Why Residential Proxies Fail to Bypass Akamai Bot Manager](https://medium.com/@antozanini/why-residential-proxies-fail-to-bypass-akamai-bot-manager-4da52a0d3b37)
+-   [AI Agents Fail Because of Broken Data Architecture, Not Weak Models](https://pub.towardsai.net/ai-agents-fail-because-of-broken-data-architecture-not-weak-models-45e26362828c)
 
 ## Mito      
 -   [Automatically Generating Data Exploration Code in Python With Mito](https://dev.to/antozanini/automatically-generating-data-exploration-code-in-python-with-mito-3j7l)
