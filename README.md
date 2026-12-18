@@ -41,6 +41,7 @@
 -   [10 best AI tools for real estate investors: Complete 2026 guide](https://blog.apify.com/ai-tools-for-real-estate-investors/)
 -   [Where does AI get its information? The data sources behind every answer](https://blog.apify.com/ai-information/)
 -   [AI agent examples in 2026: how companies actually use agentic AI](https://blog.apify.com/ai-agent-examples/)
+-   [Claude web scraping: give Claude live web data with Apify MCP](https://blog.apify.com/claude-web-scraping/)
 -   [Best web data tools for AI agents in 2027](https://blog.apify.com/best-web-data-tools-for-ai-agents/)
 
 ## Apostrophe
