@@ -1067,6 +1067,7 @@
 -   [How to Reduce Residential Proxy Bandwidth Costs](https://medium.com/@antozanini/how-to-reduce-residential-proxy-bandwidth-costs-022807d01db0)
 -   [Why Residential Proxies Fail to Bypass Akamai Bot Manager](https://medium.com/@antozanini/why-residential-proxies-fail-to-bypass-akamai-bot-manager-4da52a0d3b37)
 -   [AI Agents Fail Because of Broken Data Architecture, Not Weak Models](https://pub.towardsai.net/ai-agents-fail-because-of-broken-data-architecture-not-weak-models-45e26362828c)
+-   [Inside Amazon’s 2027 Six-Layer Anti-Bot Stack: How to Scrape Through It](https://medium.com/@antozanini/inside-amazons-2027-six-layer-anti-bot-stack-how-to-scrape-through-it-a2ead23a2fbf)
 
 ## Mito      
 -   [Automatically Generating Data Exploration Code in Python With Mito](https://dev.to/antozanini/automatically-generating-data-exploration-code-in-python-with-mito-3j7l)
