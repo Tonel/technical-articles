@@ -1208,6 +1208,7 @@
 -   [Playwright MCP vs chrome-devtools-mcp: Clearing Up the Confusion](https://www.scraping.club/p/playwright-mcp-vs-chrome-devtools-mcp)
 -   [How Humanization Works in Anti-Detect Browser Automation Tools](https://www.scraping.club/p/how-humanization-works-web-scraping)
 -   [Inside the World of AI Tarpits: How to Trap Unwanted AI Crawlers](https://www.scraping.club/p/ai-tarpits-trap-unwanted-ai-crawlers)
+-   [Automated Robots.txt Parsing With Protego](https://www.scraping.club/p/automated-robotstxt-parsing-protego)
 
 ## Tina
 -   [How To Create a Markdown Blog With Next.js](https://tina.io/blog/simple-markdown-blog-nextjs/)
