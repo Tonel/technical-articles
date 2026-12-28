@@ -556,7 +556,6 @@
 
 ### Bright Data x Techjury
 -   [Most Common Anti-Bot Measures and How to Bypass Them](https://techjury.net/blog/common-anti-bot-measures-and-how-to-bypass-them/)
--   [How to Crawl a Site Without Getting Blocked?](https://techjury.net/blog/how-to-crawl-a-site-without-getting-blocked/)
 
 ## Browser Use
 -   [Top 7 Providers of Browser Infrastructure](https://levelup.gitconnected.com/top-7-providers-of-browser-infrastructure-477a560b33cd)
