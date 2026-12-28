@@ -464,9 +464,6 @@
 -   [How to Use Jev with Scraped Data: Scenarios and Examples with Code](https://brightdata.com/blog/ai/jev-with-bright-data)
 -   [How to Prevent Blocks in Sherlock with Bright Data Web Unlocker API](https://brightdata.com/blog/how-tos/sherlock-with-bright-data)
 -   [8 Best Black Friday Deal Monitor Tools, Price Trackers, and APIs Compared](https://brightdata.com/blog/web-data/best-black-friday-deal-monitor-tools)
-
-### Bright Data x Geekflare
--   [How to Scrape Google Search Results: SERP Scraping in Python](https://geekflare.com/how-to-perform-serp-scraping-in-python/)
    
 ### Bright Data x GitHub
 -   [Python Web Scraping Guide](https://github.com/luminati-io/Python-web-scraping) (Ghostwriting)
