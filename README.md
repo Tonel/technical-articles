@@ -335,7 +335,6 @@
 -   [Integrate Bright Data’s SERP API into an AI Agent in IBM watsonx](https://brightdata.com/blog/ai/ibm-watsonx-with-serp-api)
 -   [Connect Bright Data’s Web MCP to Copilot Studio for Enterprise AI Applications](https://brightdata.com/blog/ai/copilot-studio-with-web-mcp)
 -   [Web Unblocker vs Scraping Browser: How to Pick the Right Tool](https://brightdata.com/blog/authors/antonello-zanini)
--   [Using TensorFlow to Analyze Data Collected via Bright Data](https://brightdata.com/blog/web-data/using-tensorflow-analyze-bright-data)
 -   [Multi-Modal ML Pipelines Using PyTorch With Bright Data](https://brightdata.com/blog/ai/multi-modal-ml-pipelines-pytorch-bright-data)
 -   [Integrate Langfuse into a Bright Data–Powered AI Agent for Observability](https://brightdata.com/blog/ai/langfuse-with-bright-data)
 -   [Build Accessible Enterprise AI Voice Agents with LiveKit and Bright Data](https://brightdata.com/blog/ai/voice-agents-with-livekit-and-bright-data)
