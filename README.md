@@ -1094,7 +1094,7 @@
 -   [Undoing Local and Remote Changes with git revert](https://blog.openreplay.com/undoing-local-and-remote-changes-with-git-revert/)
 
 ## Pieces
--   [Best Clipboard Apps for Developers](https://code.pieces.app/blog/best-clipboard-apps-for-developers)
+-   [Best Clipboard Apps for Developers](https://pieces.app/blog/best-clipboard-apps-for-developers)
 
 ## Reflect
 -   [Interacting with native alerts using Selenium WebDriver](https://reflect.run/articles/interacting-with-native-alerts-using-selenium-webdriver/)
