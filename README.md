@@ -1,5 +1,5 @@
 # Technical Articles by Antonello Zanini
-⚠️ I also wrote 100+ additional articles as a ghostwriter that I cannot disclose ⚠️ 
+⚠️ I also wrote 100+ additional articles as a ghostwriter that I cannot disclose, as well as 50+ blog posts that are no longer online. ⚠️ 
 
 ## Apify
 -   [How to scrape a website (ultimate guide for 2025)](https://blog.apify.com/how-to-scrape-website/)
