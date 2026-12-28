@@ -1086,25 +1086,6 @@
 ## Pieces
 -   [Best Clipboard Apps for Developers](https://pieces.app/blog/best-clipboard-apps-for-developers)
 
-## Reflect
--   [Interacting with native alerts using Selenium WebDriver](https://reflect.run/articles/interacting-with-native-alerts-using-selenium-webdriver/)
--   [What is the Next.js equivalent for Angular?](https://reflect.run/articles/what-is-the-nextjs-equivalent-for-angular/)
--   [Everything you need to know about NoSuchElementException in Selenium](https://reflect.run/articles/everything-you-need-to-know-about-nosuchelementexception-in-selenium/)
--   [Testing email workflows with Selenium](https://reflect.run/articles/testing-email-workflows-with-selenium/)
--   [How to test SMS workflows in Selenium](https://reflect.run/articles/how-to-test-sms-workflows-in-selenium/)
--   [Visual testing in Playwright](https://reflect.run/articles/visual-testing-in-playwright/)
--   [How to automatically generate social share images for your blog](https://reflect.run/articles/how-to-automatically-generate-social-share-images/)
--   [How to test drag-and-drop interactions in Playwright](https://reflect.run/articles/how-to-test-drag-and-drop-interactions-in-playwright/)
--   [How to fix an InvalidSelectorException in Selenium](https://reflect.run/articles/fixing-invalidselectorexception-in-selenium/)
--   [How to deal with StaleElementReferenceException in Selenium](https://reflect.run/articles/how-to-deal-with-staleelementreferenceexception-in-selenium/)
--   [Testing drag-and-drop workflows in Cypress](https://reflect.run/articles/testing-drag-and-drop-workflows-using-cypress/)
--   [Testing emails using Cypress](https://reflect.run/articles/testing-emails-using-cypress/)
--   [Installing ChromeDriver and Python Selenium](https://reflect.run/articles/installing-chromedriver-and-python-selenium/) (only [Alternative to WebDrivers: Reflect](https://reflect.run/articles/installing-chromedriver-and-python-selenium/#alternative-to-webdrivers-reflect))
--   [How to save and restore state in Cypress tests](https://reflect.run/articles/how-to-save-and-restore-state-in-cypress-tests/) (only [State management made easy with Reflect](https://reflect.run/articles/how-to-save-and-restore-state-in-cypress-tests/#state-management-made-easy-with-reflect))
--   [How to save and load cookies in Selenium WebDriver](https://reflect.run/articles/how-to-save-and-load-cookies-in-selenium-webdriver/) (only [Dealing with cookies has never been easier with Reflect](https://reflect.run/articles/how-to-save-and-load-cookies-in-selenium-webdriver/#dealing-with-cookies-has-never-been-easier-with-reflect))
--   [Fixing Cypress cross-origin errors](https://reflect.run/articles/fixing-cypress-cross-origin-errors/) (only [Cross-domain testing made easy with Reflect](https://reflect.run/articles/fixing-cypress-cross-origin-errors/#cross-domain-testing-made-easy-with-reflect))
--   [Testing Shadow DOM elements in Selenium](https://reflect.run/articles/testing-shadow-dom-elements-in-selenium/) (only [Test Shadow DOM elements with no code in Reflect](https://reflect.run/articles/testing-shadow-dom-elements-in-selenium/#test-shadow-dom-elements-with-no-code-in-reflect))
-
 ## Scrape.do
 -   [Complete X/Twitter Scraping Guide for 2026: Tweets, Profile Info, Trending Topics](https://scrape.do/blog/twitter-x-scraping/)
 -   [Playwright MCP Deep Dive: The Ultimate Guide with Examples](https://scrape.do/blog/playwright-mcp/)
