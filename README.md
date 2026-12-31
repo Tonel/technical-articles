@@ -1,6 +1,11 @@
 # Technical Articles by Antonello Zanini
 ⚠️ I also wrote 100+ additional articles as a ghostwriter that I cannot disclose, as well as 50+ blog posts that are no longer online. ⚠️ 
 
+> [!TIP]
+> 🗺️ <a href="https://tonel.github.io/portfolio-alias/" target="_blank">Explore <i><b>Portfolio Atlas</b></i></a>
+>
+> Discover the numbers behind my work through an interactive, data-driven experience.
+
 ## Apify
 -   [How to scrape a website (ultimate guide for 2025)](https://blog.apify.com/how-to-scrape-website/)
 -   [How to bypass CAPTCHA in web scraping (step-by-step guide)](https://blog.apify.com/bypass-captcha/)
