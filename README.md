@@ -114,9 +114,6 @@
 -   [How To Implement Custom Error Responses in Express](https://auth0.com/blog/how-to-implement-custom-error-responses-in-expressjs/)
 -   [Protect Your Site from Bots with CAPTCHAs and JavaScript Challenges](https://auth0.com/blog/protect-site-from-bots-with-captchas-javascript-challenges/)
 
-## Bejamas
--   [Apostrophe CMS](https://bejamas.io/hub/headless-cms/apostrophe)
-
 ## Best Proxy Review
 -   [Web Scraping With Rust: A Step-By-Step Guide](https://www.bestproxyreview.com/web-scraping-with-rust/) (Ghostwriting)
 
