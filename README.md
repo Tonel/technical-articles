@@ -1064,6 +1064,9 @@
 ## Pieces
 -   [Best Clipboard Apps for Developers](https://pieces.app/blog/best-clipboard-apps-for-developers)
 
+## Proxy-Seller
+-   [What is data scraping? How it works, which tools fit, and what it costs](https://proxy-seller.com/blog/what-is-data-scraping-how-it-works-which-tools-fit-and-what-it-costs/)
+
 ## Scrape.do
 -   [Complete X/Twitter Scraping Guide for 2026: Tweets, Profile Info, Trending Topics](https://scrape.do/blog/twitter-x-scraping/)
 -   [Playwright MCP Deep Dive: The Ultimate Guide with Examples](https://scrape.do/blog/playwright-mcp/)
@@ -1158,6 +1161,7 @@
 -   [How Humanization Works in Anti-Detect Browser Automation Tools](https://www.scraping.club/p/how-humanization-works-web-scraping)
 -   [Inside the World of AI Tarpits: How to Trap Unwanted AI Crawlers](https://www.scraping.club/p/ai-tarpits-trap-unwanted-ai-crawlers)
 -   [Automated Robots.txt Parsing With Protego](https://www.scraping.club/p/automated-robotstxt-parsing-protego)
+-   [Hands-On with Scrape.do extractAI: Using AI Decision Models to Build Fast Web Parsers](https://www.scraping.club/p/hands-on-with-scrapedo-extractai)
 
 ## Tina
 -   [How To Create a Markdown Blog With Next.js](https://tina.io/blog/simple-markdown-blog-nextjs/)
